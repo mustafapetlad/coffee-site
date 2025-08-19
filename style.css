@@ -1,0 +1,132 @@
+/* Global settings */
+* {
+  box-sizing: border-box;
+}
+
+
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+/* ======================== HEADER ======================== */
+.header{
+    width: 100%;
+    height: max-content;
+    background-color: #6f4e37;
+    padding: 5px;
+    color: white;
+    text-align: center;
+    font-size: 13px; 
+    margin: 0px;
+    padding: 0px;
+
+}
+
+.header img{
+    width: 30px;
+    height: auto;
+    text-align: center;
+    padding: 0px;
+    margin: 0px;
+}
+
+/* ======================== LAYOUT HELPERS ======================== */
+.container{
+    width: 100%;
+    height: max-content;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.padding{
+    padding: 20px;
+}
+
+.background{
+    background-color: #efece7;
+}
+
+.content{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.heading{
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.button{
+    max-width: max-content;
+    background-color: #6f4e37;
+    color: white;
+    padding: 10px 40px;
+    border-radius: 5px;
+}
+
+/* ======================== FIRST CONTAINER ======================== */
+.logo img{
+    width: 200px;
+    height: auto;
+    padding-left: 50px;
+}
+
+/* ======================== SECOND CONTAINER ======================== */
+.left-1 img{
+    width: 400px;
+    height: auto;
+    border-radius: 50%;
+    margin-top: 30px;
+    margin-left: 0px;
+}
+
+.right-1{
+    padding-right: 0px;
+    padding-top: 20px;
+}
+
+/* ======================== THIRD CONTAINER ======================== */
+.coffee-3{
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.coffee-3 img{
+    width:250px;
+    height: auto;
+}
+
+.underline{
+    border-bottom: 1px solid grey;
+}
+
+/* ======================== FORTH CONTAINER ======================== */
+.right-2 img{
+    width: 500px;
+    height: auto;
+    margin-right: 140px;
+    margin-top: 30px;
+}
+
+.left-2{
+    padding-left: 150px;
+    padding-right: 100px;
+}
+
+/* ======================== FOOTER ======================== */
+.footer{
+    width: 100%;
+    height: auto;
+    background-color: #6f4e37;
+    color: white;
+    text-align: center;
+    font-size: 13px; 
+    margin: 0px;
+    padding: 1px;
+}
